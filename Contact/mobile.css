@@ -631,3 +631,54 @@ body::before {
     scroll-behavior: auto;
   }
 }
+
+
+/* ==========================================
+   MOBILE CONTACT — CLICKABLE EMAIL & ARROW
+========================================== */
+
+.mc-email-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #490f16;
+}
+
+.mc-email-link .mc-contact-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.mc-email-link .mc-contact-text strong {
+  overflow-wrap: anywhere;
+}
+
+.mc-email-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  margin-left: auto;
+  color: #490f16;
+}
+
+.mc-email-arrow svg {
+  display: block;
+  width: 20px !important;
+  height: 20px !important;
+  flex-shrink: 0;
+}
+
+.mc-email-link:active {
+  opacity: 0.7;
+}
+
+.mc-email-link:focus-visible {
+  outline: 2px solid #490f16;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
